@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>Contact Us - Flare Web</title>
+    <!-- SEO Optimization -->
+    <meta name="description"
+        content="Get in touch with Flare Web. We are ready to spark your brand's digital presence. Find our office location, email, and phone contact information." />
+    <meta name="keywords"
+        content="contact Flare Web, get in touch, web agency contact, Florida digital agency, web design consultation" />
+    <meta name="author" content="Flare Web" />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href="https://www.flareweb.in/contact.html" />
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://www.flareweb.in/contact.html" />
+    <meta property="og:title" content="Contact Us - Flare Web" />
+    <meta property="og:description"
+        content="Get in touch with Flare Web. We are ready to spark your brand's digital presence." />
+    <meta property="og:image" content="https://www.flareweb.in/logo1.png" />
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://www.flareweb.in/contact.html" />
+    <meta property="twitter:title" content="Contact Us - Flare Web" />
+    <meta property="twitter:description"
+        content="Get in touch with Flare Web. We are ready to spark your brand's digital presence." />
+    <meta property="twitter:image" content="https://www.flareweb.in/logo1.png" />
+    <!-- Add new minimal favicon -->
+    <link rel="shortcut icon" href="fav.png" type="image/x-icon">'/>
+    <path d='M30 70 L50 30 L70 70 Z' fill='white' /></svg>">
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800;900&family=Sora:wght@400;600;700;800&family=Inter:wght@400;500;600;700;800;900&display=swap"
+        rel="stylesheet">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#ff5f14",
+                        "background-light": "#f8f6f5",
+                        "background-dark": "#23150f",
+                    },
+                    fontFamily: {
+                        "display": ["Inter", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-size: 24px;
+        }
+
+        /* Background slow zoom */
+        .hero-bg {
+            animation: zoomBg 15s ease-in-out infinite alternate;
+        }
+
+        @keyframes zoomBg {
+            from {
+                transform: scale(1.1);
+            }
+
+            to {
+                transform: scale(1.2);
+            }
+        }
+
+        /* Text reveal animation */
+        .hero-title {
+            opacity: 0;
+            transform: translateY(50px);
+            animation: slideUp 1s ease forwards;
+        }
+
+        .hero-sub {
+            opacity: 0;
+            transform: translateY(40px);
+            animation: slideUp 1s ease forwards;
+            animation-delay: 0.4s;
+        }
+
+        @keyframes slideUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        /* Gradient Text */
+        .gradient-text {
+            background: linear-gradient(to right, #6366f1, #ec4899);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        /* Fade Up Animation */
+        .fade-up {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.8s ease;
+        }
+
+        .fade-up.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* Contact Card Animation */
+        .contact-card {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 0.6s ease;
+        }
+
+        .contact-card.show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .contact-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 20px 40px rgba(99, 102, 241, 0.15);
+            border-color: rgba(99, 102, 241, 0.3);
+        }
+
+        /* Map Pin Bounce */
+        .pin-bounce {
+            animation: pinBounce 2s infinite ease-in-out;
+        }
+
+        @keyframes pinBounce {
+
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+
+            50% {
+                transform: translateY(-15px);
+            }
+        }
+
+        /* Custom Mobile Menu */
+        #mobile-menu {
+            transition: max-height 0.4s ease-in-out, opacity 0.4s ease-in-out;
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+        }
+
+        #mobile-menu.open {
+            max-height: 400px;
+            opacity: 1;
+        }
+
+        @keyframes shimmer {
+            0% {
+                transform: translateX(-100%);
+            }
+
+            100% {
+                transform: translateX(100%);
+            }
+        }
+
+        @keyframes shimmer {
+            0% {
+                transform: translateX(-100%);
+            }
+
+            100% {
+                transform: translateX(100%);
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100">
+    <div class="relative flex min-h-screen w-full flex-col overflow-x-hidden">
+
+        <!-- Stylish New Header -->
+        <header
+            class="fixed top-0 z-50 w-full transition-all duration-300 bg-white/70 dark:bg-background-dark/70 backdrop-blur-xl border-b border-white/20 dark:border-white/10 shadow-[0_4px_30px_rgba(0,0,0,0.1)]">
+            <div class="mx-auto flex max-w-[1200px] items-center justify-between px-6 py-4">
+
+                <!-- Brand Logo & Name -->
+                <a href="index.html" class="flex items-center gap-3 group">
+                    <img src="logo1.png" alt="Flare Web Logo"
+                        class="h-16 w-auto object-contain transform group-hover:scale-105 transition-transform duration-300">
+                </a>
+
+                <!-- Desktop Nav (Pill shaped) -->
+                <nav
+                    class="hidden md:flex items-center gap-2 bg-slate-100/50 dark:bg-slate-800/50 p-1.5 rounded-full border border-slate-200/50 dark:border-slate-700/50">
+                    <a class="px-5 py-2 text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-primary transition-all rounded-full hover:bg-white/50 dark:hover:bg-slate-700/50"
+                        href="index.html">Home</a>
+                    <a class="px-5 py-2 text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-primary transition-all rounded-full hover:bg-white/50 dark:hover:bg-slate-700/50"
+                        href="about.html">About</a>
+                    <a class="px-5 py-2 text-sm font-semibold text-slate-600 dark:text-slate-300 hover:text-primary transition-all rounded-full hover:bg-white/50 dark:hover:bg-slate-700/50"
+                        href="service.html">Services</a>
+                    <a class="px-5 py-2 text-sm font-semibold bg-white dark:bg-slate-700 text-primary shadow-sm rounded-full transition-all"
+                        href="contact.html">Contact</a>
+                </nav>
+
+                <!-- CTA Button -->
+                <div class="hidden md:flex items-center gap-4">
+                    <a href="contact.html"
+                        class="group relative overflow-hidden rounded-full bg-slate-900 dark:bg-white px-8 py-3 text-sm font-bold text-white dark:text-slate-900 transition-all hover:scale-105 hover:shadow-xl">
+                        <span class="relative z-10 flex items-center gap-2">
+                            Work With Us
+                            <span
+                                class="material-symbols-outlined text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                        </span>
+                        <div
+                            class="absolute inset-0 bg-gradient-to-r from-primary to-pink-500 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                        </div>
+                    </a>
+                </div>
+
+                <!-- Mobile Toggle -->
+                <button id="mobile-menu-btn"
+                    class="md:hidden flex items-center justify-center text-slate-900 dark:text-white hover:text-primary transition-colors">
+                    <span class="material-symbols-outlined text-3xl">menu</span>
+                </button>
+            </div>
+
+            <!-- Mobile Menu Dropdown -->
+            <div id="mobile-menu"
+                class="md:hidden bg-white dark:bg-background-dark border-b border-primary/10 px-6 py-4">
+                <nav class="flex flex-col gap-4">
+                    <a class="text-base font-semibold text-slate-700 dark:text-slate-300 hover:text-primary"
+                        href="index.html">Home</a>
+                    <a class="text-base font-semibold text-slate-700 dark:text-slate-300 hover:text-primary"
+                        href="about.html">About</a>
+                    <a class="text-base font-semibold text-slate-700 dark:text-slate-300 hover:text-primary"
+                        href="service.html">Services</a>
+                    <a class="text-base font-semibold text-primary" href="contact.html">Contact</a>
+                    <a href="contact.html"
+                        class="mt-4 w-full flex justify-center items-center gap-2 rounded-full bg-gradient-to-r from-primary to-pink-500 px-6 py-3 text-sm font-bold text-white shadow-lg shadow-primary/20">
+                        Work With Us
+                        <span class="material-symbols-outlined text-sm">arrow_forward</span>
+                    </a>
+                </nav>
+            </div>
+        </header>
+
+        <main class="flex-1">
+
+            <!-- Full Width Hero Section -->
+            <section class="relative h-[600px] w-full overflow-hidden flex items-center">
+                <!-- Background Image & Gradient overlay -->
+                <div class="absolute inset-0">
+                    <img src="https://images.unsplash.com/photo-1497215728101-856f4ea42174?auto=format&fit=crop&w=1600&q=70"
+                        class="w-full h-full object-cover scale-110 hero-bg" alt="Modern Office Setup"
+                        fetchpriority="high">
+                    <div
+                        class="absolute inset-0 bg-gradient-to-t from-background-light dark:from-background-dark via-black/60 to-black/80">
+                    </div>
+                </div>
+
+                <!-- Content -->
+                <div class="relative z-20 mx-auto max-w-[1200px] px-6 text-center">
+                    <div class="overflow-hidden w-full">
+                        <h1 class="hero-title text-5xl md:text-7xl lg:text-8xl font-black text-white leading-tight"
+                            style="font-family: 'Sora', sans-serif;">
+                            Get In <span
+                                class="text-transparent bg-clip-text bg-gradient-to-r from-primary to-pink-500 pb-2 inline-block">Touch</span>
+                        </h1>
+                    </div>
+
+                    <p class="hero-sub mt-6 max-w-2xl mx-auto text-lg text-gray-200"
+                        style="font-family: 'Poppins', sans-serif;">
+                        We're here to help you scale your digital presence. Let's start a conversation about your next
+                        big project.
+                    </p>
+
+                    <div
+                        class="mt-8 mx-auto h-1 w-24 rounded-full bg-gradient-to-r from-primary to-pink-500 animate-pulse">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Contact Info Cards (Overlapping Hero) -->
+            <div class="max-w-[1200px] mx-auto px-6 -mt-32 relative z-30">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div
+                        class="contact-card bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center group transition-all">
+                        <div
+                            class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-all transform group-hover:scale-110 group-hover:rotate-12">
+                            <span class="material-symbols-outlined text-3xl">location_on</span>
+                        </div>
+                        <h3
+                            class="text-xl font-bold mb-2 text-slate-900 dark:text-white group-hover:text-primary transition-colors">
+                            Our Office</h3>
+                        <p class="text-slate-600 dark:text-slate-400">Tiruppur, Tamil Nadu,<br />India - 641604</p>
+                    </div>
+                    <div class="contact-card bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center group transition-all"
+                        style="transition-delay: 0.1s;">
+                        <div
+                            class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-all transform group-hover:scale-110 group-hover:rotate-12">
+                            <span class="material-symbols-outlined text-3xl">call</span>
+                        </div>
+                        <h3
+                            class="text-xl font-bold mb-2 text-slate-900 dark:text-white group-hover:text-primary transition-colors">
+                            Call Us</h3>
+                        <a href="tel:+918428386610">
+                            <p class="text-slate-600 dark:text-slate-400">+91 84898 68898<br />+91 84283 86610</p>
+                        </a>
+                    </div>
+                    <div class="contact-card bg-white dark:bg-slate-800 p-8 rounded-2xl shadow-xl border border-slate-100 dark:border-slate-700 flex flex-col items-center text-center group transition-all"
+                        style="transition-delay: 0.2s;">
+                        <div
+                            class="w-16 h-16 bg-primary/10 rounded-full flex items-center justify-center mb-6 text-primary group-hover:bg-primary group-hover:text-white transition-all transform group-hover:scale-110 group-hover:rotate-12">
+                            <span class="material-symbols-outlined text-3xl">mail</span>
+                        </div>
+                        <h3
+                            class="text-xl font-bold mb-2 text-slate-900 dark:text-white group-hover:text-primary transition-colors">
+                            Email Us</h3>
+                        <a href="mailto: flarewesolution@gmail.com">
+                            <p class="text-slate-600 dark:text-slate-400">
+                                flarewesolution@gmail.com</p>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Form and Map Section -->
+            <div class="max-w-[1200px] mx-auto px-6 py-28">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-16">
+
+                    <!-- Contact Form -->
+                    <div
+                        class="fade-up bg-white dark:bg-slate-800 p-8 md:p-12 rounded-3xl shadow-2xl border border-slate-100 dark:border-slate-700">
+                        <div class="mb-8">
+                            <h2 class="text-3xl md:text-4xl font-black mb-3 text-slate-900 dark:text-white"
+                                style="font-family: 'Sora', sans-serif;">Send us a <span
+                                    class="gradient-text pb-1">Message</span></h2>
+                            <p class="text-slate-600 dark:text-slate-400 text-lg">Fill out the form below and our team
+                                will get back to you within 24 hours.</p>
+                        </div>
+                        <form class="space-y-6">
+                            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                                <div class="flex flex-col gap-2">
+                                    <label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Full
+                                        Name</label>
+                                    <input
+                                        class="w-full rounded-xl border-slate-200 dark:border-slate-700 dark:bg-slate-900 focus:ring-2 focus:ring-primary focus:border-primary p-4 transition-all"
+                                        placeholder="John Doe" type="text" />
+                                </div>
+                                <div class="flex flex-col gap-2">
+                                    <label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Phone
+                                        Number</label>
+                                    <input
+                                        class="w-full rounded-xl border-slate-200 dark:border-slate-700 dark:bg-slate-900 focus:ring-2 focus:ring-primary focus:border-primary p-4 transition-all"
+                                        placeholder="+91 00000 00000" type="tel" />
+                                </div>
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Email
+                                    Address</label>
+                                <input
+                                    class="w-full rounded-xl border-slate-200 dark:border-slate-700 dark:bg-slate-900 focus:ring-2 focus:ring-primary focus:border-primary p-4 transition-all"
+                                    placeholder="john@example.com" type="email" />
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Service
+                                    Required</label>
+                                <select
+                                    class="w-full rounded-xl border-slate-200 dark:border-slate-700 dark:bg-slate-900 focus:ring-2 focus:ring-primary focus:border-primary p-4 transition-all">
+                                    <option value="">Select a Service</option>
+                                    <option value="web-dev">Web Development</option>
+                                    <option value="mobile-app">Mobile App Development</option>
+                                    <option value="ui-ux">UI/UX Design</option>
+                                    <option value="seo">Digital Marketing</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="flex flex-col gap-2">
+                                <label class="text-sm font-semibold text-slate-700 dark:text-slate-300">Your
+                                    Message</label>
+                                <textarea
+                                    class="w-full rounded-xl border-slate-200 dark:border-slate-700 dark:bg-slate-900 focus:ring-2 focus:ring-primary focus:border-primary p-4 transition-all"
+                                    placeholder="How can we help you?" rows="4"></textarea>
+                            </div>
+                            <button
+                                class="group w-full bg-primary text-white font-bold py-4 rounded-xl shadow-[0_0_20px_rgba(255,95,20,0.4)] hover:shadow-[0_0_30px_rgba(255,95,20,0.6)] hover:bg-primary/90 transition-all flex items-center justify-center gap-2 transform hover:-translate-y-1 mt-4"
+                                type="button">
+                                <span>Send Message</span>
+                                <span
+                                    class="material-symbols-outlined text-lg group-hover:translate-x-2 transition-transform">send</span>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Map Section -->
+                    <div class="fade-up flex flex-col h-full min-h-[500px]" style="transition-delay: 0.2s;">
+                        <div
+                            class="flex-1 bg-slate-200 dark:bg-slate-800 rounded-3xl overflow-hidden shadow-2xl relative border-4 border-white dark:border-slate-700">
+                            <iframe
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3267.646648201317!2d77.33798089999999!3d11.1090033!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3ba907f39f405f01%3A0x8fa72b1776c91252!2sAnu%20Business%20Center!5e1!3m2!1sen!2sin!4v1772279980908!5m2!1sen!2sin"
+                                width="100%" height="100%" style="border:0; position: absolute; inset: 0;"
+                                allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                        </div>
+
+                        <div class="mt-8 flex gap-4">
+                            <div
+                                class="w-full bg-white dark:bg-slate-800 p-6 rounded-2xl shadow-lg border border-slate-100 dark:border-slate-700 flex items-center gap-6 group hover:border-primary transition-colors">
+                                <div
+                                    class="text-primary bg-primary/10 p-4 rounded-full group-hover:bg-primary group-hover:text-white transition-all transform group-hover:rotate-12">
+                                    <span class="material-symbols-outlined text-3xl">schedule</span>
+                                </div>
+                                <div>
+                                    <p class="font-bold text-xl text-slate-900 dark:text-white mb-1">Business Hours</p>
+                                    <p class="text-slate-600 dark:text-slate-400">Mon - Sat: 9:00 AM - 6:00 PM</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+
+        </main>
+
+        <!-- Standard Footer -->
+        <footer class="border-t border-primary/10 bg-white dark:bg-background-dark py-16">
+            <div class="mx-auto max-w-[1200px] px-6">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12 mb-12">
+
+                    <div class="col-span-1 md:col-span-2 lg:col-span-1">
+                        <a href="index.html"
+                            class="flex items-center gap-3 mb-6 hover:scale-105 transition-transform origin-left group">
+                            <img src="logo1.png" alt="Flare Web Logo"
+                                class="h-16 w-auto object-contain transform group-hover:scale-105 transition-transform duration-300">
+                        </a>
+                        <p class="text-slate-500 dark:text-slate-400 text-sm leading-relaxed">Crafting premium digital
+                            experiences through innovative design, flawless development, and results-driven marketing
+                            strategies.</p>
+                    </div>
+
+                    <div>
+                        <h4 class="text-slate-900 dark:text-white font-bold mb-6 text-lg">Quick Links</h4>
+                        <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                            <li><a href="index.html"
+                                    class="hover:text-primary hover:translate-x-2 transition-all inline-block">Home</a>
+                            </li>
+                            <li><a href="about.html"
+                                    class="hover:text-primary hover:translate-x-2 transition-all inline-block">About
+                                    Us</a></li>
+                            <li><a href="service.html"
+                                    class="hover:text-primary hover:translate-x-2 transition-all inline-block">Services</a>
+                            </li>
+                            <li><a href="contact.html"
+                                    class="hover:text-primary hover:translate-x-2 transition-all inline-block">Contact</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 class="text-slate-900 dark:text-white font-bold mb-6 text-lg">Services</h4>
+                        <ul class="space-y-4 text-sm text-slate-500 dark:text-slate-400">
+                            <li><a href="service.html"
+                                    class="hover:text-primary hover:translate-x-2 transition-all inline-block">Web
+                                    Design</a></li>
+                            <li><a href="service.html"
+                                    class="hover:text-primary hover:translate-x-2 transition-all inline-block">Web
+                                    Development</a></li>
+                            <li><a href="service.html"
+                                    class="hover:text-primary hover:translate-x-2 transition-all inline-block">Digital
+                                    Marketing</a></li>
+                            <li><a href="service.html"
+                                    class="hover:text-primary hover:translate-x-2 transition-all inline-block">Branding</a>
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h4 class="text-slate-900 dark:text-white font-bold mb-6 text-lg">Connect</h4>
+                        <div class="flex gap-4 mb-6">
+                            <a href="#"
+                                class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white hover:-translate-y-2 transition-all shadow-sm">
+                                <span class="material-symbols-outlined text-xl">public</span>
+                            </a>
+                            <a href="mailto:info@flareweb.in"
+                                class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white hover:-translate-y-2 transition-all shadow-sm">
+                                <span class="material-symbols-outlined text-xl">alternate_email</span>
+                            </a>
+                            <a href="#"
+                                class="w-10 h-10 rounded-full bg-primary/10 flex items-center justify-center text-primary hover:bg-primary hover:text-white hover:-translate-y-2 transition-all shadow-sm">
+                                <span class="material-symbols-outlined text-xl">share</span>
+                            </a>
+                        </div>
+                        <a href="tel:+918428386610">
+                            <p class="text-sm text-slate-500 dark:text-slate-400 flex items-center gap-2">
+                                <span class="material-symbols-outlined text-primary text-sm">call</span>
+                                +91 84283 86610
+                            </p>
+                        </a>
+                    </div>
+                </div>
+
+                <div
+                    class="border-t border-primary/10 pt-8 text-center flex flex-col md:flex-row justify-between items-center gap-4">
+                    <p class="text-sm text-slate-500 dark:text-slate-400">© 2026 Flare Web. All rights
+                        reserved.</p>
+                    <div class="flex gap-6 text-sm text-slate-500 dark:text-slate-400">
+                        <a href="#" class="hover:text-primary transition-colors">Privacy Policy</a>
+                        <a href="#" class="hover:text-primary transition-colors">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- Floating WhatsApp Button -->
+        <a class="fixed bottom-8 right-8 z-[100] flex h-16 w-16 items-center justify-center rounded-full bg-[#25D366] text-white shadow-[0_0_20px_rgba(37,211,102,0.5)] hover:bg-[#20bd5a] hover:scale-110 hover:shadow-[0_0_30px_rgba(37,211,102,0.8)] transition-all animate-bounce"
+            href="https://wa.me/918428386610?text=Hello%20Flare%20Web!%20I%20am%20interested%20in%20your%20services."
+            target="_blank">
+            <svg class="h-8 w-8" fill="currentColor" viewBox="0 0 24 24">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z">
+                </path>
+            </svg>
+        </a>
+
+    </div>
+
+    <!-- Initialization Scripts -->
+    <script>
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileBtn && mobileMenu) {
+            mobileBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('open');
+            });
+        }
+
+        // Generic Fade-Up Animation
+        const faders = document.querySelectorAll('.fade-up, .contact-card');
+        const appearOptions = { threshold: 0.1, rootMargin: "0px 0px -50px 0px" };
+        const appearOnScroll = new IntersectionObserver(function (entries, observer) {
+            entries.forEach(entry => {
+                if (!entry.isIntersecting) return;
+                entry.target.classList.add('show');
+                observer.unobserve(entry.target);
+            });
+        }, appearOptions);
+
+        faders.forEach(fader => {
+            appearOnScroll.observe(fader);
+        });
+    </script>
+</body>
+
+</html>
